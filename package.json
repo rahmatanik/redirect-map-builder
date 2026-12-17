@@ -1,0 +1,45 @@
+{
+  "name": "redirect-map-builder",
+  "version": "1.0.0",
+  "description": "Turn a CSV of old \u2192 new URLs into Apache, Nginx and Netlify redirect rules \u2014 with loop, chain and duplicate detection.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "redirects",
+    "seo",
+    "migration",
+    "htaccess",
+    "nginx",
+    "netlify"
+  ],
+  "author": "Rahmat Ullah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahmatanik/redirect-map-builder.git"
+  },
+  "bin": {
+    "redirect-map-builder": "./dist/cli.js"
+  }
+}
